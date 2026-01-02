@@ -1,0 +1,23 @@
+# 数据库配置
+# websocket配置
+[ws]
+llm_url=""
+tradition_url=""
+
+[[ws.clients]]
+model= "C01-一期(量产)"
+appid="252822e22"
+api_key=""
+secret=""
+[[ws.clients]]
+model= "C01-一期(量产)"
+appid="252822e21"
+api_key=""
+secret=""
+
+[[ws.clients]]
+model= "C01-一期(量产)"
+appid="252822e23"
+
+api_key=""
+secret=""
